@@ -1,0 +1,29 @@
+# ESP-IDF build outputs
+build/
+managed_components/
+sdkconfig
+sdkconfig.old
+*.log
+
+# Unused LVGL demos/examples/tests/docs (keeps repo lightweight while still building offline)
+components/lvgl/demos/
+components/lvgl/examples/
+components/lvgl/tests/
+components/lvgl/docs/
+
+# Temporary flash backups & test recordings
+fonts_bin/*_flashed.bin
+*.wav
+
+# Rust / GPUI build outputs & local binary
+pc_app/target/
+pc_app/WiFiMic.exe
+pc_app/*.exe
+
+# Python / OS / IDE
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
